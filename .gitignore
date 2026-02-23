@@ -1,0 +1,43 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+
+# Virtual environment 
+venv/
+env/
+.venv/
+.env/
+
+# My API keys and secrets
+.env
+.env.local
+
+# IDE files (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Generated cover letters (comment out if you want to track them)
+coverletters/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model cache from HuggingFace
+.cache/
+models/
+
+# Temporary files
+tmp/
+temp/
+.tmp/

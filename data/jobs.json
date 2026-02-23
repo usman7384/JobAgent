@@ -1,0 +1,42 @@
+[
+  {
+    "id": "job-001",
+    "title": "Machine Learning Engineer",
+    "company": "Cote AI Lab",
+    "description": "Build and deploy ML models for NLP and recommendation systems. Collaborate with researchers, improve model performance, and ship scalable services.",
+    "url": "https://example.com/jobs/job-001",
+    "posted_at": "2026-02-10",
+    "skills": ["python", "pytorch", "nlp", "mlops"],
+    "location": "Nice, France"
+  },
+  {
+    "id": "job-002",
+    "title": "Data Scientist",
+    "company": "Azur Analytics",
+    "description": "Analyze large datasets, build predictive models, and communicate insights to stakeholders. Experience with experimentation and model evaluation required.",
+    "url": "https://example.com/jobs/job-002",
+    "posted_at": "2026-02-12",
+    "skills": ["python", "statistics", "pandas", "experimentation"],
+    "location": "Remote"
+  },
+  {
+    "id": "job-003",
+    "title": "Backend Software Engineer",
+    "company": "Mediterranean Systems",
+    "description": "Develop backend services for data platforms. Build APIs, optimize performance, and contribute to cloud infrastructure.",
+    "url": "https://example.com/jobs/job-003",
+    "posted_at": "2026-02-15",
+    "skills": ["python", "apis", "postgres", "docker"],
+    "location": "Antibes, France"
+  },
+  {
+    "id": "job-004",
+    "title": "NLP Research Engineer",
+    "company": "Language Coast",
+    "description": "Research and prototype NLP pipelines and transformer models. Publish findings and help transition research into production.",
+    "url": "https://example.com/jobs/job-004",
+    "posted_at": "2026-02-18",
+    "skills": ["nlp", "transformers", "python", "research"],
+    "location": "Remote"
+  }
+]
