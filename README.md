@@ -1,4 +1,4 @@
-# 🎯 IntelliApply AI
+# 🎯 Job Agent
 
 *A fun AI project that writes cover letters for you!*
 
@@ -93,6 +93,18 @@ Here's what each schema in `schemas.py` does:
 **Why bother?** Because the LLM returns JSON and we need to trust the shape of that data. Pydantic's `model_validate()` catches bad/missing fields immediately instead of blowing up somewhere downstream. It also makes the code self-documenting — you can look at the schema and instantly know what data a function expects or returns.
 
 ## 🎛️ Configuration
+
+**Tech stack:**
+
+| Tool / Library | What it's used for |
+|---|---|
+| [LangChain](https://www.langchain.com/) | Agent framework — orchestrates the whole tool-calling workflow |
+| [Mistral AI](https://mistral.ai/) | LLM backend for ranking jobs and writing cover letters |
+| [HuggingFace Sentence Transformers](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | Generates embeddings for semantic CV↔job matching |
+| [Pydantic v2](https://docs.pydantic.dev/) | Data validation and typed schemas (see above) |
+| [Pinecone](https://www.pinecone.io/) | Optional cloud vector DB for scalable job search |
+| [NumPy](https://numpy.org/) | Cosine similarity math for the in-memory fallback search |
+| [python-dotenv](https://github.com/theskumar/python-dotenv) | Loads API keys from `.env` file |
 
 **Environment variables** (in `.env`):
 ```bash
